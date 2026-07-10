@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header>
+        <h1>🌤 Weather Forecast</h1>
+
+        <button id="themeBtn">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </header>
+
+    <!-- Search -->
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="city"
+            placeholder="Enter city name">
+
+        <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+    <!-- Current Location -->
+
+    <button id="locationBtn">
+        <i class="fa-solid fa-location-crosshairs"></i>
+        Current Location
+    </button>
+
+    <!-- Loading -->
+
+    <div id="loading" class="loading">
+        Loading...
+    </div>
+
+    <!-- Error -->
+
+    <div id="error" class="error">
+        City not found.
+    </div>
+
+    <!-- Current Weather -->
+
+    <div class="weather-card">
+
+        <img id="weatherIcon" src="" alt="weather">
+
+        <h2 id="temp">--°C</h2>
+
+        <h3 id="cityName">City Name</h3>
+
+        <p id="weatherType">Weather</p>
+
+    </div>
+
+    <!-- Weather Details -->
+
+    <div class="details">
+
+        <div class="card">
+            <i class="fa-solid fa-temperature-half"></i>
+            <h4>Feels Like</h4>
+            <p id="feelsLike">--°C</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-droplet"></i>
+            <h4>Humidity</h4>
+            <p id="humidity">--%</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-wind"></i>
+            <h4>Wind</h4>
+            <p id="wind">-- km/h</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-eye"></i>
+            <h4>Visibility</h4>
+            <p id="visibility">-- km</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-cloud"></i>
+            <h4>Clouds</h4>
+            <p id="clouds">--%</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-gauge-high"></i>
+            <h4>Pressure</h4>
+            <p id="pressure">-- hPa</p>
+        </div>
+
+    </div>
+
+    <!-- Sunrise Sunset -->
+
+    <div class="sun-container">
+
+        <div class="sun-card">
+
+            <i class="fa-solid fa-sun"></i>
+
+            <h4>Sunrise</h4>
+
+            <p id="sunrise">--</p>
+
+        </div>
+
+        <div class="sun-card">
+
+            <i class="fa-solid fa-moon"></i>
+
+            <h4>Sunset</h4>
+
+            <p id="sunset">--</p>
+
+        </div>
+
+    </div>
+
+    <!-- Forecast -->
+
+    <h2 class="forecast-heading">
+        5-Day Forecast
+    </h2>
+
+    <div id="forecast" class="forecast">
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
